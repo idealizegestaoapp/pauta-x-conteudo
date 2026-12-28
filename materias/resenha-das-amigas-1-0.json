@@ -1,0 +1,108 @@
+{
+  "modo": "novo",
+  "editoria": "musica",
+  "etiquetas": [
+    "Resenha das Amigas",
+    "Funk",
+    "Sertanejo"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "Resenha das Amigas 1.0: agora são elas",
+    "linha_fina": "A Billboard Brasil confirmou a gravação para 12 de janeiro, em São Paulo, com 18 nomes anunciados.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/resenha-das-amigas-1-0/capa.jpg",
+      "alt": "Mari Fernandez, Roberta Miranda e Manu Bahtidão cantando, em colagem com copos de chope e uma coroa",
+      "legenda": "",
+      "credito": "Arte: Pauta X, com imagens dos clipes",
+      "foco_x": 50,
+      "foco_y": 35,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "A gravação está marcada para 12 de janeiro de 2027, em São Paulo.",
+      "São 18 nomes anunciados, do sertanejo ao rap.",
+      "A produção é de DG e Batidão Stronda, os mesmos da Resenha 011.",
+      "A música ainda não saiu."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Faltava mulher na resenha. Faltava! A Billboard Brasil confirmou, em 28 de dezembro, a Resenha das Amigas 1.0, com gravação marcada para 12 de janeiro de 2027, em São Paulo."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "A reclamação veio antes"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "No dia 17 de dezembro, a cantora Lou Garcia reclamou no X que as paradas só tinham homem. Segundo o Popline, nas resenhas mais ouvidas mulher aparecia só como convidada."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Quem está na mesa"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "São 18 nomes anunciados, de sertanejo, funk, forró, pop e rap:"
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "Ana Liz",
+          "Camila Miranda",
+          "Duda Bertelli",
+          "Duquesa",
+          "Fernandinha",
+          "Lexa",
+          "Ludmilla",
+          "Luísa Sonza",
+          "Manu Bahtidão",
+          "Márcia Fellipe",
+          "Mari Fernandez",
+          "Mariana Fagundes",
+          "Marília Tavares",
+          "MC Mari",
+          "Melody",
+          "Roberta Miranda",
+          "Sofia",
+          "Yasmin Santos"
+        ]
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Quem produz"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A produção é de DG e Batidão Stronda, os mesmos da Resenha 011, que chegou ao topo do Hot 100 da Billboard Brasil."
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "Não confunda",
+        "texto": "A música ainda não saiu. Já existe outra faixa chamada Resenha das Amigas nas plataformas, e não é essa."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Quem não podia faltar nessa mesa?"
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Billboard Brasil, 28 de dezembro de 2026",
+        "url": ""
+      },
+      {
+        "titulo": "Popline",
+        "url": ""
+      },
+      {
+        "titulo": "Publicação de Lou Garcia no X, 17 de dezembro de 2026",
+        "url": ""
+      }
+    ],
+    "legenda_instagram": "Faltava mulher na resenha. Faltava! 🍻\n\nA Billboard Brasil confirmou: a Resenha das Amigas 1.0 será gravada em 12 de janeiro, em São Paulo.\n\nSão 18 nomes anunciados, entre eles Ludmilla, Luísa Sonza, Mari Fernandez, Melody e Roberta Miranda. A produção é de DG e Batidão Stronda.\n\n⚠️ A música ainda não saiu. A que já está nas plataformas é outra.\n\nQuem não podia faltar nessa mesa? 👇\n\nFontes: Billboard Brasil e Popline\nLeia mais em pautax.blog\n\n#PautaX #ResenhaDasAmigas",
+    "video_url": "https://www.youtube.com/shorts/0vr0wXj_ybg"
+  }
+}
