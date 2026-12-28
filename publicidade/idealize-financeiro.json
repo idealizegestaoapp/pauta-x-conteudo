@@ -1,0 +1,45 @@
+{
+  "anunciante": "Idealize Gestão",
+  "nome": "Idealize Financeiro",
+  "link": "https://idealizegestao.app.br/?utm_source=pautax&utm_medium=banner&utm_campaign=financeiro",
+  "alt": "Idealize Gestão: contas, caixa e DFC no mesmo lugar. Teste grátis por 7 dias.",
+  "inicio": "2026-12-28",
+  "fim": "2027-01-31",
+  "peso": 1,
+  "status": "ativa",
+  "artes": {
+    "home-topo": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/topo.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/topo-celular.jpg"
+    },
+    "home-meio": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/faixa.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/faixa-celular.jpg"
+    },
+    "home-final": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/faixa.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/faixa-celular.jpg"
+    },
+    "lateral": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/lateral.jpg"
+    },
+    "materia-meio": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/largo.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/faixa-celular.jpg"
+    },
+    "materia-final": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/faixa.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/faixa-celular.jpg"
+    },
+    "editoria-topo": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/topo.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/topo-celular.jpg"
+    },
+    "rodape-celular": {
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/rodape-celular.jpg"
+    },
+    "newsletter": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/idealize-financeiro/largo.jpg"
+    }
+  }
+}
