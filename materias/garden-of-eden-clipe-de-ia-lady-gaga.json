@@ -1,0 +1,95 @@
+{
+  "modo": "novo",
+  "editoria": "musica",
+  "quadro": "paralelos-musicais",
+  "etiquetas": [
+    "Lady Gaga",
+    "Inteligência artificial",
+    "Mayhem"
+  ],
+  "campos": {
+    "tipo": "episodio",
+    "numero_episodio": 3,
+    "titulo": "Garden of IA-den: se a Gaga não faz, a IA faz",
+    "linha_fina": "Um clipe de Garden of Eden feito por fãs com inteligência artificial viralizou. Tem jardim, raiz e cobra gigante. Só não tem a Lady Gaga.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/garden-of-eden-clipe-de-ia-lady-gaga/capa.jpg",
+      "alt": "Lady Gaga em show, à esquerda, e a versão dela criada por inteligência artificial, à direita, com uma cobra de papel e uma maçã com chip",
+      "legenda": "À esquerda, a Gaga na turnê Mayhem Ball. À direita, a imagem feita com IA.",
+      "credito": "Arte: Pauta X, com imagens da edição de Monster Films e do clipe de fãs feito com IA",
+      "foco_x": 50,
+      "foco_y": 35,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "O clipe foi feito por fãs, com IA. Não é oficial.",
+      "A música é do álbum Mayhem, de 2025.",
+      "No Brasil, a faixa tem certificado de diamante.",
+      "Não encontramos comentário da cantora até 28 de dezembro."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "No primeiro jardim do Éden, tinha uma cobra, uma tentação e um fruto proibido. No da Lady Gaga também. Só que o fruto proibido é a inteligência artificial."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "A música que ficou sem clipe"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Garden of Eden saiu em março de 2025, no álbum Mayhem. Na letra, o paraíso é uma noite na pista de dança. No Brasil, a faixa ganhou certificado de diamante. Clipe oficial, não encontramos nenhum."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A Gaga ia fazer? Ninguém sabe. A IA foi lá e fez."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que tem no vídeo"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "São cerca de 37 segundos, com uma estufa abandonada, um vestido de raízes e uma cobra gigante. Parece real, mas é tudo falso: a cantora não gravou nenhuma daquelas cenas. Não conseguimos confirmar quem criou o clipe."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Amor e confusão"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Parte dos fãs elogiou a criatividade e achou que o vídeo captou os trejeitos dela. Outra parte criticou: disse que o clipe é óbvio demais e que a Gaga jamais faria algo assim. Também apareceu o medo de clipes feitos por IA virarem costume."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Até a publicação desta matéria, não encontramos comentário da cantora nem da gravadora."
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "Como não cair em vídeo de IA",
+        "texto": "Antes de compartilhar, veja se o vídeo está nos canais oficiais do artista. Desconfie de clipe novo que só aparece em perfis de fãs ou de fofoca. E, se for postar, avise que foi feito com IA."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Moral da história"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Se a Gaga não faz, a IA faz por ela. Mas fica a pergunta: você morderia essa maçã ou esperaria a Gaga de verdade?"
+      }
+    ],
+    "video_url": "https://www.youtube.com/shorts/F1KfhB09knk",
+    "fontes": [
+      {
+        "titulo": "Quenty, 28 de dezembro de 2026",
+        "url": "https://quenty.com.br/resumo/28-dezembro-2026/fas-de-lady-gaga-fazem-clipe-de-garden-of-eden-com-ia-e-o-resultado-vira-treta-sobre-o-que-gaga-jamais-faria"
+      },
+      {
+        "titulo": "Wikipédia, Garden of Eden (Lady Gaga song)",
+        "url": "https://en.wikipedia.org/wiki/Garden_of_Eden_(Lady_Gaga_song)"
+      }
+    ],
+    "legenda_instagram": "Garden of IA-den 🍎🐍\n\nSe a Gaga não faz, a IA faz por ela.\n\nEstá viralizando um clipe de Garden of Eden, da Lady Gaga, feito por fãs com inteligência artificial. Tem jardim, raiz e cobra gigante. Só não tem a Gaga.\n\nA música é do álbum Mayhem, de 2025, e não ganhou clipe oficial. Os fãs racharam: uns amaram, outros acham que ela jamais faria isso.\n\nAté agora, ela não comentou.\n\nVocê morderia essa maçã ou esperaria a Gaga de verdade? 👇\n\n#PautaX #LadyGaga #GardenOfEden"
+  }
+}
