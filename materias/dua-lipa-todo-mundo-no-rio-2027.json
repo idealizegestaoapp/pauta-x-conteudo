@@ -1,0 +1,105 @@
+{
+  "modo": "novo",
+  "editoria": "musica",
+  "etiquetas": [
+    "Dua Lipa",
+    "Todo Mundo no Rio",
+    "Copacabana"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "Dua Lipa no Todo Mundo no Rio 2027? O que se sabe até agora",
+    "linha_fina": "Jornal britânico diz que a cantora está em negociações avançadas para o show gratuito em Copacabana. Prefeitura e organização ainda não confirmaram nada.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/dua-lipa-todo-mundo-no-rio-2027/capa.jpg",
+      "alt": "Colagem com Dua Lipa rindo dentro de um avião de papel que sobrevoa o mar do Rio, com sol, coqueiro, arara e o calçadão de Copacabana",
+      "legenda": "Pousa, Dua Lipa? A colagem é nossa. A confirmação ainda não veio.",
+      "credito": "Arte: Pauta X",
+      "foco_x": 50,
+      "foco_y": 40,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "A informação é do jornal britânico The Sun, publicada em 27 de dezembro.",
+      "Não há notícia de contrato fechado.",
+      "Até 28 de dezembro, prefeitura e organização não tinham se manifestado.",
+      "Katy Perry também aparece como cotada."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Atenção, passageiros: o voo de Londres para o Rio pode estar quase saindo. E a passageira seria Dua Lipa."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Segundo o The Sun, a cantora está em negociações avançadas para ser a atração do Todo Mundo no Rio de 2027, o show gratuito na praia de Copacabana. A notícia saiu no domingo, 27 de dezembro, e foi repercutida por sites brasileiros como Billboard Brasil e POPline."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que é fato e o que é boato"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "É fato que o jornal publicou a informação. Mas ele não diz se existe acordo fechado. A prefeitura do Rio e a organização do evento ainda não se manifestaram. Ou seja: por enquanto, é especulação."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Essa pista tem história"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Madonna pousou em Copacabana em 2024. Lady Gaga veio em 2025 e Shakira, em 2026. Se o acordo sair, Dua Lipa seria a primeira britânica a comandar o evento, segundo o jornal."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Ela já conhece o caminho"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em novembro de 2025, Dua passou uma semana entre São Paulo e Rio. Na Gávea, foi vista tomando caipirinha e comendo espetinho. No show do dia 22, no Rio, cantou Mas Que Nada, de Jorge Ben Jor."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "E falou em português com o público. Disse que foi recebida com tanto amor que nunca mais queria ir embora."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "E a Katy Perry?"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Ela também quer embarcar. O nome de Katy Perry aparece como cotado para o mesmo show. Também sem confirmação."
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "O que é o Todo Mundo no Rio",
+        "texto": "É o projeto da prefeitura que leva, desde 2024, um grande nome da música mundial para um show gratuito na praia de Copacabana. As edições acontecem em maio."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "E aí, torre de controle: libera o pouso da Dua ou manda outro avião?"
+      }
+    ],
+    "video_url": "https://www.youtube.com/shorts/iODRb9zot5I",
+    "fontes": [
+      {
+        "titulo": "Billboard Brasil, 27 de dezembro de 2026",
+        "url": "https://billboard.com.br/dua-lipa-todo-mundo-no-rio-2027-copacabana/"
+      },
+      {
+        "titulo": "POPline, Dua Lipa no Todo Mundo no Rio 2027?",
+        "url": "https://portalpopline.com.br/dua-lipa-todo-mundo-no-rio-2027-tabloides-britanicos/"
+      },
+      {
+        "titulo": "CNN Brasil, a semana de Dua Lipa no Brasil",
+        "url": "https://www.cnnbrasil.com.br/pop/samba-churrasquinho-e-praia-saiba-como-foi-a-semana-de-dua-lipa-no-brasil/"
+      },
+      {
+        "titulo": "Band, a declaração em português",
+        "url": "https://www.band.com.br/entretenimento/em-portugues-dua-lipa-se-declara-ao-rio-de-janeiro-nunca-mais-quero-ir-embora-202511231158"
+      }
+    ],
+    "legenda_instagram": "✈️ Atenção, passageiros: o voo Londres–Rio pode estar quase saindo.\n\nSegundo o The Sun, Dua Lipa está em negociações avançadas para o Todo Mundo no Rio 2027, de graça, em Copacabana.\n\nEla já conhece o caminho: em 2025, tomou caipirinha, comeu churrasquinho e cantou Mas Que Nada no Rio.\n\nMas calma: é especulação. Prefeitura e organização ainda não confirmaram nada.\n\nE aí, libera o pouso da Dua ou manda outro avião? 👇\n\n🎵 Levitating, Dua Lipa\n\n#DuaLipa #TodoMundoNoRio #Copacabana #PautaX"
+  }
+}
