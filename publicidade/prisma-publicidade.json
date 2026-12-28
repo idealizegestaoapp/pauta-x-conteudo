@@ -1,0 +1,45 @@
+{
+  "anunciante": "Prisma Publicidade",
+  "nome": "Prisma Publicidade",
+  "link": "https://wa.me/5577991436159?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20no%20Pauta%20X%20e%20quero%20o%20diagn%C3%B3stico%20gratuito%20do%20meu%20Instagram.",
+  "alt": "Prisma Publicidade: diagnóstico gratuito do seu Instagram. Peça pelo WhatsApp (77) 99143-6159.",
+  "inicio": "2026-12-28",
+  "fim": "2027-01-31",
+  "peso": 1,
+  "status": "ativa",
+  "artes": {
+    "home-topo": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/topo.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/topo-celular.jpg"
+    },
+    "home-meio": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/faixa.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/faixa-celular.jpg"
+    },
+    "home-final": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/faixa.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/faixa-celular.jpg"
+    },
+    "lateral": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/lateral.jpg"
+    },
+    "materia-meio": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/largo.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/faixa-celular.jpg"
+    },
+    "materia-final": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/faixa.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/faixa-celular.jpg"
+    },
+    "editoria-topo": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/topo.jpg",
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/topo-celular.jpg"
+    },
+    "rodape-celular": {
+      "celular": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/rodape-celular.jpg"
+    },
+    "newsletter": {
+      "computador": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/publicidade/prisma-publicidade/largo.jpg"
+    }
+  }
+}
