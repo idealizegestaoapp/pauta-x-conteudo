@@ -1,0 +1,112 @@
+{
+  "modo": "novo",
+  "editoria": "noticias",
+  "etiquetas": [
+    "Clima",
+    "Onda de calor",
+    "Saúde"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "Calor de grande perigo: alerta vermelho em 2.387 cidades",
+    "linha_fina": "O novo aviso do Inmet vale para toda a quarta-feira, 30 de dezembro, em áreas de 15 estados e do Distrito Federal.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/onda-de-calor-alerta-vermelho-30-de-dezembro/capa.jpg",
+      "alt": "Mapa do Brasil em colagem, com os 15 estados do alerta e o Distrito Federal em vermelho, um sol e um termômetro",
+      "legenda": "Em vermelho, os estados com áreas no aviso. Nem todas as cidades deles estão incluídas.",
+      "credito": "Arte: Pauta X",
+      "foco_x": 50,
+      "foco_y": 50,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "O aviso vale das 0h às 23h59 de quarta-feira, 30 de dezembro.",
+      "São 2.387 cidades em 15 estados e no DF.",
+      "Vermelho é o nível mais alto da escala do Inmet.",
+      "Desmaio ou confusão mental: ligue 192."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "O Instituto Nacional de Meteorologia (Inmet) emitiu nesta segunda-feira, 28 de dezembro, um novo alerta vermelho de onda de calor. Ele vale para toda a quarta-feira, 30, e alcança 2.387 cidades."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Até o fim de terça-feira, 29, continua valendo o aviso anterior, que cobre 1.940 cidades de dez estados e do Distrito Federal."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que é o alerta vermelho"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "É o nível mais alto da escala, chamado de grande perigo. Ele é usado quando a temperatura fica pelo menos 5 °C acima da média por mais de cinco dias."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Onde vale"
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "**Nordeste:** Bahia, Ceará, Maranhão, Paraíba, Pernambuco e Piauí",
+          "**Sudeste:** Espírito Santo, Minas Gerais, Rio de Janeiro e São Paulo",
+          "**Centro-Oeste:** Goiás, Mato Grosso, Mato Grosso do Sul e Distrito Federal",
+          "**Norte:** Tocantins",
+          "**Sul:** Paraná"
+        ]
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O aviso cobre áreas desses estados, e não todas as cidades deles."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Até quando vai o calor"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Segundo a Climatempo, o calor deve continuar pelo menos até sexta-feira, 1º de janeiro. Isso não quer dizer que o alerta vermelho já esteja prorrogado."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Como se proteger"
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "Beba água ao longo do dia, mesmo sem sede.",
+          "Evite o sol e o exercício pesado nas horas mais quentes.",
+          "Use roupas leves, chapéu e protetor solar.",
+          "Fique em lugares ventilados ou frescos.",
+          "Não deixe crianças nem animais dentro do carro fechado."
+        ]
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "Quando pedir ajuda",
+        "texto": "Tontura, dor de cabeça, náusea e fraqueza podem ser sinais de que o calor está fazendo mal. Em caso de desmaio ou confusão mental, ligue 192, o SAMU. Crianças, idosos, gestantes, pessoas com doenças crônicas e quem trabalha ao ar livre precisam de mais atenção."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Inmet, aviso de 28 de dezembro de 2026",
+        "url": ""
+      },
+      {
+        "titulo": "TMC",
+        "url": "https://tmc.com.br/brasil/onda-de-calor-inmet-emite-novo-alerta-vermelho-para-15-estados-e-o-df/"
+      },
+      {
+        "titulo": "NC News",
+        "url": "https://ncnews.com.br/2026/12/28/onda-de-calor-inmet-alerta-vermelho/"
+      },
+      {
+        "titulo": "Francês News",
+        "url": "https://francesnews.com.br/post/2026/12/28/51106-inmet-amplia-alerta-vermelho-de-calor-para-2387-cidades-veja-os-estados"
+      }
+    ],
+    "legenda_instagram": "Calor de grande perigo. 🔴\n\nO Inmet emitiu novo alerta vermelho para esta quarta (30), o dia todo: 2.387 cidades em 15 estados e no DF.\n\nÉ o nível mais alto da escala: 5 °C ou mais acima da média, por mais de 5 dias.\n\n💧 Beba água mesmo sem sede\n🌳 Evite o sol nas horas mais quentes\n👵 Cuide de crianças, idosos e pets\n🚨 Desmaio ou confusão mental? Ligue 192\n\nMarque alguém que esquece de beber água.\n\nFonte: Inmet\nMais em pautax.blog\n\n#PautaX #OndaDeCalor #Inmet"
+  }
+}
