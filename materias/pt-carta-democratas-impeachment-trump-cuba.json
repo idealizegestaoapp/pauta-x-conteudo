@@ -1,5 +1,5 @@
 {
-  "modo": "novo",
+  "modo": "ajuste",
   "editoria": "noticias",
   "etiquetas": [
     "Atualidades",
@@ -12,10 +12,10 @@
     "titulo": "PT prepara carta por impeachment de Trump após ataque a Cuba",
     "linha_fina": "Documento seria enviado ao Partido Democrata, de oposição ao presidente americano. Entre os democratas, não há consenso sobre a medida.",
     "foto": {
-      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/pt-carta-democratas-impeachment-trump-cuba/capa.jpg",
-      "alt": "Colagem com um envelope aberto entre o Congresso Nacional, em Brasília, e o Capitólio, em Washington",
-      "legenda": "A carta sairia de Brasília com destino a Washington.",
-      "credito": "Arte: Pauta X",
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/pt-carta-democratas-impeachment-trump-cuba/capa-foto.jpg",
+      "alt": "Colagem com foto de um aperto de mão entre dois homens de terno, com as bandeiras dos Estados Unidos e do Brasil, sobre o plenário da Câmara americana, e um envelope com a palavra impeachment",
+      "legenda": "Foto de arquivo. A iniciativa da carta é atribuída a lideranças do PT.",
+      "credito": "Arte: Pauta X, com fotos de arquivo",
       "foco_x": 50,
       "foco_y": 50,
       "largura": 1080,
