@@ -1,5 +1,5 @@
 {
-  "modo": "novo",
+  "modo": "ajuste",
   "editoria": "cinema-e-series",
   "etiquetas": [
     "A Vida Invisível",
@@ -9,7 +9,7 @@
   "campos": {
     "tipo": "noticia",
     "titulo": "A Vida Invisível: antes da tela, a página",
-    "linha_fina": "O filme premiado em Cannes nasceu de um romance que várias editoras brasileiras recusaram. Veja o que mudou do livro para o cinema e o que disse a crítica.",
+    "linha_fina": "O romance que várias editoras brasileiras recusaram virou filme premiado em Cannes. Conheça a história do livro, o elenco, o que mudou na adaptação e o que disse a crítica, dos elogios às ressalvas.",
     "foto": {
       "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/capa.jpg",
       "alt": "Colagem com as duas irmãs do filme A Vida Invisível abraçadas, saindo de um livro aberto, com cartas e teclas de piano ao redor",
@@ -21,15 +21,19 @@
       "altura": 810
     },
     "resumo": [
-      "O livro é de Martha Batalha e saiu em 2016.",
-      "O filme é de Karim Aïnouz e saiu em 2019.",
-      "Ganhou o prêmio principal da mostra Um Certo Olhar, em Cannes.",
-      "O destino das irmãs muda do livro para o filme."
+      "O livro de estreia de Martha Batalha saiu em 2016.",
+      "O filme de Karim Aïnouz venceu a mostra Um Certo Olhar, em Cannes, em 2019.",
+      "Livro e filme contam destinos diferentes para as duas irmãs.",
+      "A crítica elogiou muito, mas houve ressalvas."
     ],
     "blocos": [
       {
         "tipo": "paragrafo",
-        "texto": "Todo bom filme nasce de um livro? Não. Mas alguns só existem porque alguém escreveu antes. A Vida Invisível é um deles."
+        "texto": "Todo bom filme nasce de um livro? Não. Há grandes filmes que começaram direto no roteiro. Mas alguns só existem porque alguém escreveu antes. A Vida Invisível é um deles."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Antes de Cannes, das críticas e do streaming, havia uma escritora estreante tentando terminar um romance à noite, depois do trabalho."
       },
       {
         "tipo": "intertitulo",
@@ -37,7 +41,42 @@
       },
       {
         "tipo": "paragrafo",
-        "texto": "A Vida Invisível de Eurídice Gusmão é o romance de estreia de Martha Batalha. Várias editoras brasileiras recusaram o texto antes de ele ser vendido para uma editora da Alemanha. Saiu no Brasil em 2016, pela Companhia das Letras. Em 2026, ganhou uma edição de dez anos."
+        "texto": "Martha Batalha nasceu no Recife e cresceu no Rio de Janeiro. Foi jornalista, criou uma editora e se mudou para Nova York em 2008."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Lá, trabalhava em uma editora durante o dia e escrevia à noite e nos fins de semana. Em texto no blog da Companhia das Letras, ela conta que jogou fora quatro livros antes deste. O romance começou depois do nascimento da filha e, quando engrenou, ficou pronto em cerca de nove meses."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/martha.jpg",
+          "alt": "Capa do livro A Vida Invisível de Eurídice Gusmão ao lado da escritora Martha Batalha",
+          "legenda": "Martha Batalha e o romance de estreia.",
+          "credito": "Arte: Pauta X, com fotos de imprensa e de divulgação.",
+          "largura": 1080,
+          "altura": 660
+        }
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Aí veio a parte difícil. Várias editoras brasileiras recusaram o texto. A primeira a comprar os direitos foi a alemã Suhrkamp. Outros países vieram em seguida. Só então o livro encontrou casa no Brasil, na Companhia das Letras, em 2016."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em 2026, o romance ganhou uma edição de dez anos, com apresentação inédita da autora."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Do que fala o romance"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Eurídice Gusmão é uma mulher de classe média, casada e mãe de dois filhos. Por fora, está tudo certo. Por dentro, sobra talento e falta espaço. Ela cozinha, costura, inventa projetos. E, a cada vez, a vida doméstica dá um jeito de apagar o que ela criou."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A editora resume a personagem como a mulher que poderia ter sido. É daí que vem o título: não é que Eurídice não exista. É que ninguém repara."
       },
       {
         "tipo": "intertitulo",
@@ -45,23 +84,87 @@
       },
       {
         "tipo": "paragrafo",
-        "texto": "O diretor Karim Aïnouz contou à CartaCapital que, ao terminar o livro, reconheceu ali a história da mãe. O romance virou filme, com roteiro dele, de Murilo Hauser e de Inés Bortagaray."
+        "texto": "O filme também nasceu de uma perda. O diretor cearense Karim Aïnouz contou ao Festival de Cannes que tudo começou com a morte da mãe dele, em 2015. Ele sentia que a história dela, e a das mulheres daquela geração, tinha ficado sem registro. Foi quando o produtor Rodrigo Teixeira lhe entregou o manuscrito de Martha."
       },
       {
-        "tipo": "intertitulo",
-        "texto": "Duas irmãs separadas"
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/karim.jpg",
+          "alt": "Karim Aïnouz de smoking azul ao lado de uma carta de papel endereçada à mamãe",
+          "legenda": "O diretor Karim Aïnouz.",
+          "credito": "Arte: Pauta X, com fotos de imprensa e de divulgação.",
+          "largura": 1080,
+          "altura": 666
+        }
       },
       {
         "tipo": "paragrafo",
-        "texto": "A história se passa no Rio dos anos 1950. Eurídice sonha com o piano. Guida quer viver um amor. A família separa as duas, e as cartas de uma nunca chegam à outra."
+        "texto": "Karim teve dúvidas. Estranhou que chamassem um homem para adaptar uma história tão feminina. Aceitou depois de pensar no lugar de onde falaria. A equipe conversou com mulheres de cerca de 90 anos, que contaram ter sido desencorajadas a seguir o que gostavam."
+      },
+      {
+        "tipo": "citacao",
+        "texto": "Um grito contra o patriarcado",
+        "autor": "Karim Aïnouz, sobre o filme, ao AdoroCinema"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O roteiro é dele, de Murilo Hauser e de Inés Bortagaray."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "A história do filme, sem spoiler"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Rio de Janeiro, anos 1950. Eurídice e Guida são filhas de portugueses e melhores amigas. Eurídice quer estudar piano em Viena. Guida quer viver um grande amor. Um dia, Guida foge. Quando volta, a família já decidiu por elas."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "As duas passam a viver separadas, uma imaginando a vida da outra. Guida escreve. As cartas não chegam."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/irmas.jpg",
+          "alt": "Dois selos de correio: Eurídice ao piano, de camisa vermelha, e Guida, de blusa amarela, com uma carta entre elas",
+          "legenda": "Eurídice e Guida em cenas do filme.",
+          "credito": "Arte: Pauta X, com fotos de imprensa e de divulgação.",
+          "largura": 1080,
+          "altura": 694
+        }
       },
       {
         "tipo": "intertitulo",
         "texto": "Quem é quem"
       },
       {
+        "tipo": "lista",
+        "itens": [
+          "Carol Duarte é Eurídice, a irmã que sonha com o piano.",
+          "Julia Stockler é Guida, a irmã que foge.",
+          "Gregório Duvivier é Antenor, o marido de Eurídice.",
+          "Bárbara Santos é Filomena, que ajuda Guida quando ela mais precisa.",
+          "Fernanda Montenegro é Eurídice, décadas depois."
+        ]
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/elenco.jpg",
+          "alt": "Cinco selos com Carol Duarte, Julia Stockler, Gregório Duvivier, Bárbara Santos e Fernanda Montenegro",
+          "legenda": "O elenco principal.",
+          "credito": "Arte: Pauta X, com fotos de imprensa e de divulgação.",
+          "largura": 1080,
+          "altura": 904
+        }
+      },
+      {
         "tipo": "paragrafo",
-        "texto": "Carol Duarte é Eurídice e Julia Stockler é Guida. Gregório Duvivier faz Antenor, o marido de Eurídice. Bárbara Santos é Filomena. Fernanda Montenegro vive Eurídice décadas depois."
+        "texto": "Karim contou que ensaiou como num grupo de teatro. Primeiro, a equipe criava o que acontecia antes e depois de cada cena. Depois vinham o improviso e o ajuste dos diálogos. No set, ele chamava os atores pelo nome dos personagens."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A fotografia é da francesa Hélène Louvart. A trilha é de Benedikt Schiefer e divide espaço com peças de Chopin, Liszt e Grieg."
       },
       {
         "tipo": "intertitulo",
@@ -69,38 +172,178 @@
       },
       {
         "tipo": "paragrafo",
-        "texto": "Um artigo publicado em revista da USP comparou as duas obras. O livro tem narrador e um tom mais contido. O filme dispensa o narrador e aposta no melodrama, com cor e emoção à flor da pele. O destino das irmãs também muda. Aqui não tem spoiler."
+        "texto": "Adaptar é escolher. No livro, Eurídice tem vários talentos. Karim explicou à revista Continente que um filme não daria conta de todos. Escolheu a música, porque uma vida invisível também é uma vida sem voz. Um artigo publicado em uma revista da USP e outros estudos universitários apontam mais diferenças:"
+      },
+      {
+        "tipo": "tabela",
+        "cabecalho": [
+          "",
+          "Livro",
+          "Filme"
+        ],
+        "linhas": [
+          [
+            "Título",
+            "A Vida Invisível de Eurídice Gusmão",
+            "A Vida Invisível"
+          ],
+          [
+            "Quem conta",
+            "Um narrador que sabe tudo",
+            "Ninguém narra. A imagem fala"
+          ],
+          [
+            "Tom",
+            "Mais contido",
+            "Melodrama assumido, com cor e calor"
+          ],
+          [
+            "Foco",
+            "Mais em Eurídice",
+            "Dividido entre as duas irmãs"
+          ],
+          [
+            "Talento de Eurídice",
+            "Cozinha, costura e música",
+            "O piano"
+          ],
+          [
+            "Começo",
+            "Uma carta do narrador",
+            "As irmãs correndo na floresta"
+          ],
+          [
+            "Rio de Janeiro",
+            "Bairros com nome, como Tijuca e Estácio",
+            "Uma cidade quente e verde, sem endereço"
+          ],
+          [
+            "Vizinhança",
+            "As fofoqueiras têm papel na trama",
+            "Sai de cena"
+          ],
+          [
+            "Destino das irmãs",
+            "Um",
+            "Outro, bem diferente"
+          ]
+        ]
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Qual é o melhor? Depende do que você procura. O livro observa. O filme aperta o peito."
       },
       {
         "tipo": "intertitulo",
-        "texto": "A crítica amou. Mas nem toda."
+        "texto": "A crítica amou"
       },
       {
         "tipo": "paragrafo",
-        "texto": "O filme tem 94% de aprovação no Rotten Tomatoes e nota 81, de 100, no Metacritic. Em Cannes, venceu a mostra Um Certo Olhar, em 2019. Foi o escolhido do Brasil para o Oscar, mas não chegou à indicação."
+        "texto": "No Rotten Tomatoes, o filme tem 94% de aprovação, com 83 críticas. No Metacritic, a nota é 81, de 100, com 18 críticas."
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "The Hollywood Reporter elogiou as cores, a trilha e as duas protagonistas. Destacou ainda a participação de Fernanda Montenegro.",
+          "The Irish Times deu cinco estrelas e chamou atenção para o roteiro.",
+          "The Guardian deu quatro estrelas.",
+          "RogerEbert.com celebrou a volta do melodrama clássico.",
+          "O AdoroCinema deu 4,5 de 5 e considerou o melhor filme do diretor em dez anos."
+        ]
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Mas nem toda"
       },
       {
         "tipo": "paragrafo",
-        "texto": "Nem todo mundo se rendeu. O Omelete deu três estrelas de cinco e achou o resultado irregular. A Time Out Lisboa deu duas."
+        "texto": "Também houve quem torcesse o nariz. E vale ouvir."
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "O Omelete deu três estrelas de cinco. Gostou do visual e do final, mas achou o conjunto irregular e fez ressalvas à atuação de Carol Duarte.",
+          "A Time Out Lisboa deu duas de cinco e viu no filme um forte sabor de telenovela.",
+          "The Times, de Londres, deu três de cinco e sentiu a emoção cair na parte final.",
+          "Até o Hollywood Reporter, que adorou, achou o ritmo lento em alguns trechos."
+        ]
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Repare: o que uns chamam de defeito, outros chamam de estilo. O filme se vende como melodrama tropical. Quem entra nessa conversa costuma sair chorando. Quem não entra acha demais."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Prêmios"
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "Festival de Cannes 2019: prêmio principal da mostra Um Certo Olhar.",
+          "Festival de Mar del Plata 2019: prêmio do público.",
+          "Festival de Valladolid 2019: quatro prêmios.",
+          "National Board of Review 2019: lista dos melhores filmes estrangeiros."
+        ]
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O Brasil escolheu o filme para tentar uma vaga no Oscar de filme internacional. A indicação não veio."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Linha do tempo"
+      },
+      {
+        "tipo": "linha_do_tempo",
+        "itens": [
+          {
+            "data": "2008",
+            "texto": "Martha Batalha se muda para Nova York."
+          },
+          {
+            "data": "2015",
+            "texto": "Karim Aïnouz perde a mãe e, depois, recebe o manuscrito."
+          },
+          {
+            "data": "2016",
+            "texto": "O livro sai no Brasil."
+          },
+          {
+            "data": "Maio de 2019",
+            "texto": "O filme vence a mostra Um Certo Olhar, em Cannes."
+          },
+          {
+            "data": "21 de novembro de 2019",
+            "texto": "Estreia nos cinemas brasileiros."
+          },
+          {
+            "data": "2026",
+            "texto": "O romance ganha edição de dez anos."
+          }
+        ]
       },
       {
         "tipo": "entenda",
-        "titulo": "Onde ver",
-        "texto": "Em dezembro de 2026, o AdoroCinema lista o filme na Netflix e na HBO Max. O catálogo pode mudar. A classificação é 16 anos."
+        "titulo": "Onde ler e onde ver",
+        "texto": "O livro é da Companhia das Letras e tem 192 páginas. O filme dura 2h19 e tem classificação de 16 anos. Em dezembro de 2026, o AdoroCinema lista o título na Netflix e na HBO Max. O catálogo pode mudar."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Então, literatura faz falta ao cinema?"
       },
       {
         "tipo": "paragrafo",
-        "texto": "O livro deu a alma. O cinema deu o corpo. Você leu, viu ou os dois?"
+        "texto": "Neste caso, fez toda a diferença. Sem o livro, não haveria Eurídice. Sem o filme, muita gente não teria chegado ao livro. O livro deu a alma. O cinema deu o corpo."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "E você: leu, viu ou os dois?"
       }
     ],
     "fontes": [
       {
-        "titulo": "Revista Cinestesia, USP: comparação entre livro e filme",
-        "url": "https://revistas.usp.br/cinestesia/article/download/167241/163365/434090"
-      },
-      {
-        "titulo": "CartaCapital, entrevista com Karim Aïnouz",
-        "url": "https://www.cartacapital.com.br/?p=100149"
+        "titulo": "Blog da Companhia das Letras, texto de Martha Batalha",
+        "url": "https://blog.companhiadasletras.com.br/a-hora-da-boa-noticia/"
       },
       {
         "titulo": "Companhia das Letras, edição de dez anos",
@@ -111,22 +354,122 @@
         "url": "https://en.wikipedia.org/wiki/Martha_Batalha"
       },
       {
-        "titulo": "Rotten Tomatoes, Invisible Life",
+        "titulo": "Festival de Cannes, Karim Aïnouz sobre o filme",
+        "url": "https://www.festival-cannes.com/en/festival/actualites/articles/a-vida-invisivel-de-euridice-gusmao-the-invisible-life-of-euridice-gusmao-as-seen-by-karim-ainouz"
+      },
+      {
+        "titulo": "CartaCapital, entrevista com Karim Aïnouz",
+        "url": "https://www.cartacapital.com.br/?p=100149"
+      },
+      {
+        "titulo": "AdoroCinema, a equipe em Cannes",
+        "url": "https://www.adorocinema.com/noticias/filmes/noticia-148329/"
+      },
+      {
+        "titulo": "Revista Cinestesia, USP, comparação entre livro e filme",
+        "url": "https://revistas.usp.br/cinestesia/article/download/167241/163365/434090"
+      },
+      {
+        "titulo": "Revista Raído, UFGD, a transcriação do livro",
+        "url": "https://ojs.ufgd.edu.br/Raido/article/download/15936/9297/57803"
+      },
+      {
+        "titulo": "UFC, dissertação sobre livro e filme",
+        "url": "https://repositorio.ufc.br/bitstream/riufc/81936/3/2025_dis_ntlalemos.pdf"
+      },
+      {
+        "titulo": "Rotten Tomatoes",
         "url": "https://www.rottentomatoes.com/m/invisible_life"
+      },
+      {
+        "titulo": "Wikipédia, notas e elenco do filme",
+        "url": "https://en.wikipedia.org/wiki/The_Invisible_Life_of_Eur%C3%ADdice_Gusm%C3%A3o"
+      },
+      {
+        "titulo": "The Hollywood Reporter, crítica",
+        "url": "https://www.hollywoodreporter.com/review/invisible-life-euridice-gusmao-review-cannes-2019-1209878"
+      },
+      {
+        "titulo": "RogerEbert.com, crítica",
+        "url": "https://www.rogerebert.com/reviews/invisible-life-movie-review-2019"
+      },
+      {
+        "titulo": "AdoroCinema, crítica",
+        "url": "https://www.adorocinema.com/filmes/filme-249383/criticas-adorocinema/"
       },
       {
         "titulo": "Omelete, crítica",
         "url": "https://www.omelete.com.br/filmes/criticas/a-vida-invisivel"
       },
       {
-        "titulo": "Time Out Lisboa, entrevista e crítica",
-        "url": "https://www.timeout.pt/lisboa/pt/filmes/carol-duarte-a-sociedade-patriarcal-e-muito-dificil-de-combater"
+        "titulo": "Time Out Lisboa, crítica",
+        "url": "https://www.timeout.com/pt/filmes/a-vida-invisivel"
+      },
+      {
+        "titulo": "FilmAffinity, prêmios",
+        "url": "https://m.filmaffinity.com/ca/film701802.html"
       },
       {
         "titulo": "AdoroCinema, onde assistir",
         "url": "https://www.adorocinema.com/filmes/filme-249383/vod/"
       }
     ],
-    "legenda_instagram": "📖🎬 Antes da tela, a página.\n\nA Vida Invisível nasceu do livro de estreia de Martha Batalha, recusado por várias editoras brasileiras. Virou filme de Karim Aïnouz e levou o prêmio principal da mostra Um Certo Olhar, em Cannes.\n\nDuas irmãs separadas, cartas que não chegam e uma Fernanda Montenegro inesquecível.\n\nA crítica amou, mas nem toda. A gente conta no carrossel.\n\nVocê leu, viu ou os dois? 👇\n\n🎵 Estranha Forma de Vida, Amália Rodrigues\n\n#AVidaInvisível #MarthaBatalha #PautaX"
+    "legenda_instagram": "📖🎬 Antes da tela, a página.\n\nA Vida Invisível nasceu do livro de estreia de Martha Batalha, recusado por várias editoras brasileiras. Virou filme de Karim Aïnouz e levou o prêmio principal da mostra Um Certo Olhar, em Cannes.\n\nDuas irmãs separadas, cartas que não chegam e uma Fernanda Montenegro inesquecível.\n\nA crítica amou, mas nem toda. A gente conta no carrossel.\n\nVocê leu, viu ou os dois? 👇\n\n🎵 Estranha Forma de Vida, Amália Rodrigues\n\n#AVidaInvisível #MarthaBatalha #PautaX",
+    "cards": [
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/01.jpg",
+        "alt": "Capa: Antes da tela, a página. A Vida Invisível, do livro à Netflix",
+        "largura": 1080,
+        "altura": 1350
+      },
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/02.jpg",
+        "alt": "Todo bom filme nasce de um livro? Não. Mas alguns só existem porque alguém escreveu antes",
+        "largura": 1080,
+        "altura": 1350
+      },
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/03.jpg",
+        "alt": "O livro que quase ninguém quis, de Martha Batalha",
+        "largura": 1080,
+        "altura": 1350
+      },
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/04.jpg",
+        "alt": "Ele leu e pensou na própria mãe: o diretor Karim Aïnouz",
+        "largura": 1080,
+        "altura": 1350
+      },
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/05.jpg",
+        "alt": "Duas irmãs separadas: Eurídice e Guida",
+        "largura": 1080,
+        "altura": 1350
+      },
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/06.jpg",
+        "alt": "Quem é quem no elenco",
+        "largura": 1080,
+        "altura": 1350
+      },
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/07.jpg",
+        "alt": "Livro e filme comparados, sem spoiler",
+        "largura": 1080,
+        "altura": 1350
+      },
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/08.jpg",
+        "alt": "A crítica amou, mas nem toda: 94% no Rotten Tomatoes e 81 no Metacritic",
+        "largura": 1080,
+        "altura": 1350
+      },
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/a-vida-invisivel-do-livro-ao-filme/09.jpg",
+        "alt": "Você leu, viu ou os dois?",
+        "largura": 1080,
+        "altura": 1350
+      }
+    ]
   }
 }
