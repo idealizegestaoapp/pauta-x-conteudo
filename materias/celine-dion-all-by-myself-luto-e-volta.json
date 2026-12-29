@@ -1,0 +1,232 @@
+{
+  "modo": "novo",
+  "editoria": "musica",
+  "etiquetas": [
+    "Céline Dion",
+    "All by Myself",
+    "Luto",
+    "Paralelos Musicais"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "Céline Dion: ela parou no meio da música, e voltou",
+    "linha_fina": "Em 2016, Céline chorou ao cantar All by Myself, semanas depois de perder o marido e o irmão. Dez anos depois, cantou a mesma música em Paris.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/celine-dion-all-by-myself-luto-e-volta/capa.jpg",
+      "alt": "Colagem com Céline Dion emocionada, com as mãos no rosto, entre uma foto dela com René Angélil e uma cena do show em Paris",
+      "legenda": "Céline Dion em Las Vegas, em 2016, e em Paris, em 2026.",
+      "credito": "Arte: Pauta X, com imagens de divulgação e de fãs.",
+      "foco_x": 50,
+      "foco_y": 40,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "René Angélil, marido e empresário de Céline, morreu em 14 de janeiro de 2016. O irmão Daniel morreu dois dias depois.",
+      "Em fevereiro de 2016, ela chorou e parou no meio de All by Myself, em Las Vegas.",
+      "Em 2022, revelou ter a síndrome da pessoa rígida, que atrapalha até o canto.",
+      "Em 12 de setembro de 2026, fez em Paris o primeiro show completo em seis anos."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Tem música que a gente canta. E tem música que, um dia, passa a falar da gente."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "All by Myself foi lançada pelo americano Eric Carmen em 1975. Céline Dion gravou a versão dela nos anos 1990, e a música ganhou o mundo de novo. Em português, o título quer dizer algo como completamente sozinha."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Las Vegas, fevereiro de 2016"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Era a primeira apresentação dela depois de um janeiro devastador. No dia 14, morreu René Angélil, marido e empresário. Ele cuidava da carreira de Céline desde que ela tinha 12 anos. No dia 16, morreu Daniel Dion, um dos irmãos dela. Os dois tinham câncer."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Céline voltou ao palco do Colosseum, no Caesars Palace, em 23 de fevereiro. Em All by Myself, a voz falhou. Ela levou a mão ao rosto e parou de cantar por alguns instantes."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/celine-dion-all-by-myself-luto-e-volta/vegas.jpg",
+          "alt": "Céline Dion, de vestido dourado, com expressão abatida durante o show",
+          "legenda": "Céline durante All by Myself, em Las Vegas, em 23 de fevereiro de 2016.",
+          "credito": "Reprodução/YouTube",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "A despedida da mãe"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em janeiro de 2020, quase na mesma data, veio outra perda. Thérèse Tanguay-Dion, a Maman Dion, morreu aos 92 anos. Foi ela quem ajudou a lançar a carreira da filha."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Horas depois, Céline subiu ao palco em Miami e dedicou o show à mãe. Cantou Over the Rainbow."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/celine-dion-all-by-myself-luto-e-volta/mae.jpg",
+          "alt": "Céline Dion abraçada à mãe, Thérèse, em foto com efeito de jornal antigo",
+          "legenda": "Céline e a mãe, Thérèse.",
+          "credito": "Reprodução, com tratamento do Pauta X",
+          "largura": 900,
+          "altura": 675
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Quando o corpo travou"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em dezembro de 2022, Céline contou que tem a síndrome da pessoa rígida. É uma doença neurológica rara, que causa espasmos musculares e afeta a capacidade de cantar."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em entrevista à NBC News, ela explicou o ciclo: quanto mais pânico, mais espasmo."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Mesmo assim, em outra entrevista, publicada em junho de 2024, ela não deixou dúvida."
+      },
+      {
+        "tipo": "citacao",
+        "texto": "Eu vou cantar de novo. Com certeza.",
+        "autor": "Céline Dion, em entrevista publicada em junho de 2024, em tradução livre"
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/celine-dion-all-by-myself-luto-e-volta/entrevista.jpg",
+          "alt": "Céline Dion de blusa preta, em entrevista",
+          "legenda": "Céline na entrevista em que prometeu voltar a cantar.",
+          "credito": "Reprodução/YouTube",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Poucas semanas depois, em 26 de julho, ela cantou Hymne à l’amour, de Édith Piaf, na Torre Eiffel, debaixo de chuva. Foi o encerramento da cerimônia de abertura das Olimpíadas de Paris."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Paris, setembro de 2026"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "No dia 12 de setembro de 2026, Céline fez o primeiro show completo em seis anos. Foram 29 músicas, para cerca de 30 mil pessoas. Ela chorou logo na abertura."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "E, no fim da noite, voltou àquela música. Cantou o ponto mais alto de All by Myself à capela, sem a banda."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/celine-dion-all-by-myself-luto-e-volta/paris.jpg",
+          "alt": "Céline Dion canta de vestido preto, sozinha sob a luz, em um palco escuro",
+          "legenda": "All by Myself em Paris, em 25 de setembro de 2026.",
+          "credito": "Reprodução/YouTube",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A temporada em Paris prevê 26 shows, com novas datas até maio de 2027."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Linha do tempo"
+      },
+      {
+        "tipo": "linha_do_tempo",
+        "itens": [
+          {
+            "data": "14 de janeiro de 2016",
+            "texto": "Morre René Angélil."
+          },
+          {
+            "data": "16 de janeiro de 2016",
+            "texto": "Morre Daniel Dion."
+          },
+          {
+            "data": "23 de fevereiro de 2016",
+            "texto": "Céline volta aos palcos e chora em All by Myself."
+          },
+          {
+            "data": "17 de janeiro de 2020",
+            "texto": "Canta em Miami horas depois da morte da mãe."
+          },
+          {
+            "data": "Dezembro de 2022",
+            "texto": "Revela a síndrome da pessoa rígida."
+          },
+          {
+            "data": "26 de julho de 2024",
+            "texto": "Canta na Torre Eiffel, na abertura das Olimpíadas."
+          },
+          {
+            "data": "12 de setembro de 2026",
+            "texto": "Faz o primeiro show completo em seis anos."
+          }
+        ]
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "Voltar não é estar curada",
+        "texto": "A síndrome da pessoa rígida não tem cura conhecida. O tratamento busca controlar os sintomas. A volta de Céline não significa que a doença acabou."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A música diz sozinha. Paris respondeu que não."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Que música já te segurou em um momento difícil?"
+      }
+    ],
+    "cards": [],
+    "fontes": [
+      {
+        "titulo": "NME, Céline chora em All by Myself",
+        "url": "https://www.nme.com/news/music/celine-dion-3-1195710"
+      },
+      {
+        "titulo": "Good Morning America, as perdas de 2016",
+        "url": "https://www.goodmorningamerica.com/news/story/celine-dion-late-husband-live-inside-39173047"
+      },
+      {
+        "titulo": "Global News, homenagem à mãe em Miami",
+        "url": "https://globalnews.ca/news/6437476/celine-dion-over-the-rainbow-tribute-to-mother"
+      },
+      {
+        "titulo": "CBS News, a volta nas Olimpíadas",
+        "url": "https://www.cbsnews.com/news/celine-dion-paris-olympics-first-return-to-stage-since-2020"
+      },
+      {
+        "titulo": "Billboard, o repertório da estreia em Paris",
+        "url": "https://www.billboard.com/lists/celine-dion-paris-setlist-2026-songs/"
+      },
+      {
+        "titulo": "The Star Feed, a estreia em Paris",
+        "url": "https://thestarfeed.com/celine-dion-first-concert-six-years-set-list-next-shows/"
+      },
+      {
+        "titulo": "Wikipédia, All by Myself",
+        "url": "https://en.wikipedia.org/wiki/All_by_Myself"
+      }
+    ],
+    "legenda_instagram": "Em 2016, Céline Dion parou no meio de All by Myself e chorou. Dez anos depois, em Paris, a banda parou. E ela alcançou a nota."
+  }
+}
