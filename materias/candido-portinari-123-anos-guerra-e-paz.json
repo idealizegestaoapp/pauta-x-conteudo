@@ -1,0 +1,252 @@
+{
+  "modo": "novo",
+  "editoria": "cultura",
+  "etiquetas": [
+    "Atualidades",
+    "Portinari",
+    "Arte brasileira",
+    "Guerra e Paz"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "Portinari, 123 anos: o pintor que faltou na ONU",
+    "linha_fina": "Ele fez os painéis Guerra e Paz mesmo proibido de pintar pelos médicos. No dia da inauguração, em Nova York, não estava lá.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/candido-portinari-123-anos-guerra-e-paz/capa.jpg",
+      "alt": "Colagem com o retrato de Candido Portinari à frente dos painéis Guerra e Paz, entre pincéis e manchas de tinta",
+      "legenda": "Candido Portinari e detalhes dos painéis Guerra e Paz.",
+      "credito": "Arte: Pauta X. Obras e retrato: Acervo Projeto Portinari.",
+      "foco_x": 50,
+      "foco_y": 40,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "Candido Portinari nasceu em 29 de dezembro de 1903, segundo o Projeto Portinari.",
+      "Os painéis Guerra e Paz foram um presente do Brasil para a ONU.",
+      "Os médicos tinham proibido o artista de pintar, por causa da intoxicação pelas tintas.",
+      "Ele não foi à inauguração, em 1957. Era comunista e tinha a entrada negada nos Estados Unidos."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Imagine passar anos em uma obra do tamanho de um prédio. Agora imagine que ela é inaugurada na sede das Nações Unidas, em Nova York, e você não está na festa."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Foi o que aconteceu com Candido Portinari. Hoje, 29 de dezembro, ele completaria 123 anos."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Do cafezal para o Rio"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Portinari nasceu em uma fazenda de café perto de Brodowski, no interior de São Paulo. Os pais eram imigrantes italianos, da região do Vêneto. A família era pobre, e o estudo dele parou no primário."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O desenho começou cedo. Aos 15 anos, ele foi para o Rio de Janeiro estudar na Escola Nacional de Belas Artes."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em 1928, ganhou um prêmio de viagem à Europa. Foi em Paris, longe de casa, que decidiu o que queria pintar: o povo, a história e a cultura do Brasil. Voltou em 1931 e começou."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O Brasil que muita gente não queria ver"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Nas telas dele, quem trabalha na terra ocupa o centro. O lavrador aparece enorme, de pés descalços, com a plantação ao fundo."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/candido-portinari-123-anos-guerra-e-paz/lavrador.jpg",
+          "alt": "Pintura de um lavrador negro de camisa rosa e calça branca, descalço, apoiado em uma enxada diante de um cafezal",
+          "legenda": "O Lavrador de Café, 1934.",
+          "credito": "Obra de Candido Portinari. Acervo Projeto Portinari.",
+          "largura": 1023,
+          "altura": 1253
+        }
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Dez anos depois veio Retirantes, sobre famílias que fugiam da seca. É uma das imagens mais fortes da arte brasileira. Hoje, a tela está no acervo do MASP, em São Paulo."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/candido-portinari-123-anos-guerra-e-paz/retirantes.jpg",
+          "alt": "Pintura de uma família magra de retirantes, com crianças e trouxas, em uma terra seca sob o céu azul-escuro",
+          "legenda": "Retirantes, 1944.",
+          "credito": "Obra de Candido Portinari. Acervo Projeto Portinari.",
+          "largura": 1042,
+          "altura": 1104
+        }
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Mas Portinari não pintou só a dor. Ele também encheu telas de pipa, circo e brincadeira de criança."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/candido-portinari-123-anos-guerra-e-paz/pipas.jpg",
+          "alt": "Pintura de crianças de roupas coloridas com os braços para o alto, soltando pipas",
+          "legenda": "Meninos Soltando Pipas, 1947.",
+          "credito": "Obra de Candido Portinari. Acervo Projeto Portinari.",
+          "largura": 1382,
+          "altura": 778
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Guerra e Paz"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "No fim de 1952, o governo brasileiro encomendou a ele dois painéis para dar de presente à ONU. Cada um tem cerca de 14 metros de altura por 10 de largura. Juntos, somam 280 metros quadrados."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Havia um problema. As tintas estavam envenenando o pintor, e os médicos tinham mandado parar. Ele aceitou o convite mesmo assim."
+      },
+      {
+        "tipo": "citacao",
+        "texto": "Dedico-os à humanidade",
+        "autor": "Candido Portinari, sobre os painéis Guerra e Paz"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Antes de irem para Nova York, os painéis foram montados no Theatro Municipal do Rio, em 1956. Foi a chance que o público brasileiro e o próprio Portinari tiveram de ver a obra de pé."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/candido-portinari-123-anos-guerra-e-paz/paineis.jpg",
+          "alt": "Público diante dos painéis Guerra e Paz, iluminados em um palco",
+          "legenda": "Guerra e Paz em exposição no Brasil.",
+          "credito": "Obra de Candido Portinari. Acervo Projeto Portinari.",
+          "largura": 1382,
+          "altura": 778
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "A festa sem o dono"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A cerimônia na ONU foi em 6 de setembro de 1957. Portinari não foi."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Ele era comunista e tinha sido candidato pelo partido nos anos 1940. Desde aquela década, os Estados Unidos negavam a entrada dele."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Segundo o site Outras Palavras, diplomatas brasileiros chegaram a propor uma saída: ele pediria o visto no Brasil, com a garantia de que seria concedido. Portinari recusou. Queria um convite oficial."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Os painéis ficam na entrada da Assembleia Geral. A ideia é simples e forte: quem chega vê a Guerra, quem sai vê a Paz."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O preço das tintas"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Portinari morreu em 6 de fevereiro de 1962, no Rio de Janeiro, aos 58 anos. A causa foi a intoxicação pelos metais das tintas. Deixou mais de 5 mil obras."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Linha do tempo"
+      },
+      {
+        "tipo": "linha_do_tempo",
+        "itens": [
+          {
+            "data": "1903",
+            "texto": "Nasce em uma fazenda de café, perto de Brodowski (SP)."
+          },
+          {
+            "data": "1928",
+            "texto": "Ganha o prêmio de viagem à Europa."
+          },
+          {
+            "data": "1931",
+            "texto": "Volta ao Brasil."
+          },
+          {
+            "data": "1934",
+            "texto": "Pinta O Lavrador de Café."
+          },
+          {
+            "data": "1944",
+            "texto": "Pinta Retirantes."
+          },
+          {
+            "data": "1952",
+            "texto": "Recebe a encomenda de Guerra e Paz."
+          },
+          {
+            "data": "1956",
+            "texto": "Os painéis são exibidos no Theatro Municipal do Rio."
+          },
+          {
+            "data": "6 de setembro de 1957",
+            "texto": "Inauguração na ONU, sem ele."
+          },
+          {
+            "data": "6 de fevereiro de 1962",
+            "texto": "Morre no Rio de Janeiro."
+          },
+          {
+            "data": "2010",
+            "texto": "Os painéis voltam ao Brasil para exposição e restauro."
+          }
+        ]
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "29 ou 30 de dezembro?",
+        "texto": "Você pode encontrar as duas datas. O Projeto Portinari, que cuida do acervo do artista, usa o dia 29. A diferença aparece porque, naquela época, era comum confundir o dia do nascimento com o dia do registro."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Qual obra de Portinari mais marcou você?"
+      }
+    ],
+    "cards": [],
+    "fontes": [
+      {
+        "titulo": "Projeto Portinari, notas biográficas",
+        "url": "https://www.portinari.org.br/en/the-artist/biographical-notes"
+      },
+      {
+        "titulo": "Projeto Portinari no Google Arts & Culture, Guerra e Paz",
+        "url": "https://artsandculture.google.com/exhibit/war-and-peace/DQJi9lXSqG6hJA?hl=pt-br"
+      },
+      {
+        "titulo": "Agência FAPESP, painéis retornam à sede da ONU",
+        "url": "https://agencia.fapesp.br/paineis-guerra-e-paz-de-portinari-retornam-a-sede-da-onu/21824"
+      },
+      {
+        "titulo": "Agência FAPESP, O retorno de Guerra e Paz",
+        "url": "https://agencia.fapesp.br/o-retorno-de-guerra-e-paz/13210"
+      },
+      {
+        "titulo": "ONU News, 65 anos dos painéis",
+        "url": "https://news.un.org/pt/story/2022/11/1805947"
+      },
+      {
+        "titulo": "Outras Palavras, O dia em que Portinari não pisou em Nova York",
+        "url": "https://outraspalavras.net/2012/02/08/o-dia-em-que-portinari-nao-pisou-em-nova-york/"
+      }
+    ],
+    "legenda_instagram": "Ele pintou dois painéis gigantes para a ONU e não foi à inauguração. Hoje, 29 de dezembro, Candido Portinari completaria 123 anos."
+  }
+}
