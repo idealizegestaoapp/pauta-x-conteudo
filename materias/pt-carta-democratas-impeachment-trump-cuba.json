@@ -1,0 +1,137 @@
+{
+  "modo": "novo",
+  "editoria": "noticias",
+  "etiquetas": [
+    "Atualidades",
+    "Política",
+    "Cuba",
+    "Estados Unidos"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "PT prepara carta por impeachment de Trump após ataque a Cuba",
+    "linha_fina": "Documento seria enviado ao Partido Democrata, de oposição ao presidente americano. Entre os democratas, não há consenso sobre a medida.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/pt-carta-democratas-impeachment-trump-cuba/capa.jpg",
+      "alt": "Colagem com um envelope aberto entre o Congresso Nacional, em Brasília, e o Capitólio, em Washington",
+      "legenda": "A carta sairia de Brasília com destino a Washington.",
+      "credito": "Arte: Pauta X",
+      "foco_x": 50,
+      "foco_y": 50,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "Lideranças do PT elaboram uma carta ao Partido Democrata, segundo o Metrópoles.",
+      "O pedido é para que a sigla protocole o impeachment de Donald Trump.",
+      "O motivo é o ataque dos EUA a Cuba, em 28 de dezembro.",
+      "Não há confirmação de que a carta tenha sido enviada."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Lideranças do PT preparam uma carta ao Partido Democrata, dos Estados Unidos, para pedir que a sigla protocole o impeachment do presidente Donald Trump. A informação foi publicada na segunda-feira, 28 de dezembro, pela coluna de Gustavo Zucchi, no Metrópoles."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A iniciativa veio no mesmo dia do ataque americano a Cuba."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que diz o PT"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Para o partido, o impeachment pode ser aberto porque Trump atacou outro país sem autorização do Congresso americano."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O deputado Rogério Correia (PT-MG) é o único petista citado pelo nome. Ele disse à coluna que a carta é um gesto de solidariedade e que a ideia é criar um movimento internacional de pressão. Também tratou o caso como uma questão de soberania da América Latina e citou a ação dos EUA na Venezuela, no início do ano."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que diz Trump"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Trump chamou a ação de ataque de precisão. Segundo ele, a operação eliminou programas de drones e mísseis de Cuba que ameaçavam os Estados Unidos. Democratas contestam: dizem que nenhuma prova de ameaça foi apresentada ao Congresso."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "E os democratas, topam?"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Não há consenso. O deputado Ro Khanna, da Califórnia, defende que o impeachment seja a primeira medida do partido em 3 de janeiro, quando o novo Congresso toma posse. O senador Ruben Gallego, do Arizona, disse que a possibilidade deve ser estudada."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Mas o jornal Washington Sun relata que quase não há apetite para isso na bancada. A deputada Pramila Jayapal considera cedo para dizer. Já Hakeem Jeffries, que deve presidir a Câmara, condenou o ataque, mas não falou em impeachment. O plano dele é votar uma resolução que proíba ações militares em Cuba."
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "Como funciona o impeachment nos EUA",
+        "texto": "A Câmara vota a acusação por maioria simples. Depois, o Senado julga. Para tirar o presidente do cargo, são precisos dois terços dos senadores presentes. Trump já sofreu dois processos, em 2019 e em 2021, e foi absolvido nos dois. Um partido estrangeiro não pode abrir o processo: a carta seria um pedido político."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "E Cuba?"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O presidente Miguel Díaz-Canel afirmou que Cuba não vai atacar os Estados Unidos nem outro país, mas que não abre mão do direito de se defender."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que mais está em estudo"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O PT também avalia criar uma comissão de parlamentares para visitar Cuba. Para isso, deve pedir autorização ao presidente da Câmara, Hugo Motta (Republicanos-PB)."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que ainda não se sabe"
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "O texto da carta e quem vai assinar.",
+          "Se ela já foi enviada, e quando.",
+          "O que o Partido Democrata vai responder."
+        ]
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Esta matéria será atualizada se houver novidades."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Metrópoles, coluna de Gustavo Zucchi",
+        "url": "https://www.metropoles.com/colunas/gustavo-zucchi/por-cuba-pt-pedira-aos-democratas-a-abertura-de-impeachment-contra-trump"
+      },
+      {
+        "titulo": "A Tarde",
+        "url": "https://atarde.com.br/politica/pt-avanca-em-pedido-de-impeachment-de-trump-nos-eua-1414152"
+      },
+      {
+        "titulo": "The Washington Times",
+        "url": "https://www.washingtontimes.com/news/2026/dec/28/congressional-democrats-call-trump-impeachment-cuba-strike/"
+      },
+      {
+        "titulo": "The Washington Sun",
+        "url": "https://www.washingtonsun.com/congress/democrats-impeach-trump-cuba"
+      },
+      {
+        "titulo": "The Hill",
+        "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/"
+      },
+      {
+        "titulo": "Observador",
+        "url": "https://observador.pt/2026/12/29/trump-criticado-apos-ataque-imprudente-e-ilegal-a-cuba-ro-khanna-pede-destituicao-do-presidente/"
+      }
+    ],
+    "legenda_instagram": "✉️ O PT prepara uma carta ao Partido Democrata pedindo que a sigla protocole o impeachment de Donald Trump. A informação é do Metrópoles.\n\nO motivo é o ataque dos EUA a Cuba, em 28/12. Para o partido, Trump agiu sem autorização do Congresso americano. Já Trump diz que mirou uma ameaça aos EUA.\n\nAté a publicação da notícia, a carta não tinha sido enviada. E não há consenso entre os democratas.\n\nO que você acha? 👇\n\n🔗 Matéria completa em pautax.blog\n\n#Atualidades #Política #PautaX"
+  }
+}
