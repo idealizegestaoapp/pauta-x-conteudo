@@ -1,5 +1,5 @@
 {
-  "modo": "novo",
+  "modo": "ajuste",
   "editoria": "musica",
   "etiquetas": [
     "Céline Dion",
@@ -12,7 +12,7 @@
     "titulo": "Céline Dion: ela parou no meio da música, e voltou",
     "linha_fina": "Em 2016, Céline chorou ao cantar All by Myself, semanas depois de perder o marido e o irmão. Dez anos depois, cantou a mesma música em Paris.",
     "foto": {
-      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/celine-dion-all-by-myself-luto-e-volta/capa.jpg",
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/celine-dion-all-by-myself-luto-e-volta/capa-foto.jpg",
       "alt": "Colagem com Céline Dion emocionada, com as mãos no rosto, entre uma foto dela com René Angélil e uma cena do show em Paris",
       "legenda": "Céline Dion em Las Vegas, em 2016, e em Paris, em 2026.",
       "credito": "Arte: Pauta X, com imagens de divulgação e de fãs.",
@@ -227,6 +227,7 @@
         "url": "https://en.wikipedia.org/wiki/All_by_Myself"
       }
     ],
-    "legenda_instagram": "Em 2016, Céline Dion parou no meio de All by Myself e chorou. Dez anos depois, em Paris, a banda parou. E ela alcançou a nota."
+    "legenda_instagram": "Em 2016, Céline Dion parou no meio de All by Myself e chorou. Dez anos depois, em Paris, a banda parou. E ela alcançou a nota.",
+    "video_url": "https://www.youtube.com/shorts/RMGIe_3MELs"
   }
 }
