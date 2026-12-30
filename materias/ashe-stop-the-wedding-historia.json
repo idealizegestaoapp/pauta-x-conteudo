@@ -1,5 +1,5 @@
 {
-  "modo": "novo",
+  "modo": "ajuste",
   "editoria": "musica",
   "etiquetas": [
     "Ashe",
@@ -207,6 +207,7 @@
         "url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!"
       }
     ],
-    "legenda_instagram": "Ela estava feliz, se arrumando para casar. E pensou: eu devia ter parado o outro. Foi assim que nasceu Stop The Wedding!, da Ashe."
+    "legenda_instagram": "Ela estava feliz, se arrumando para casar. E pensou: eu devia ter parado o outro. Foi assim que nasceu Stop The Wedding!, da Ashe.",
+    "video_url": "https://www.youtube.com/shorts/_FbM-ADelwE"
   }
 }
