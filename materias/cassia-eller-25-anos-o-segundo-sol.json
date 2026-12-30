@@ -1,0 +1,253 @@
+{
+  "modo": "novo",
+  "editoria": "musica",
+  "etiquetas": [
+    "Cássia Eller",
+    "O Segundo Sol",
+    "MPB",
+    "Atualidades"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "25 anos sem Cássia Eller: o segundo sol nunca se pôs",
+    "linha_fina": "Ela morreu em 29 de dezembro de 2001, aos 39 anos, no auge da carreira. Em 2027, a história chega ao cinema.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/cassia-eller-25-anos-o-segundo-sol/capa.jpg",
+      "alt": "Montagem com Cássia Eller cantando ao violão diante de um sol laranja, com um mosaico de fotos dela ao fundo",
+      "legenda": "Cássia Eller, em montagem com fotos de várias fases da carreira.",
+      "credito": "Arte: Pauta X, com fotos de divulgação e arquivo.",
+      "foco_x": 55,
+      "foco_y": 35,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "Cássia Eller morreu em 29 de dezembro de 2001, aos 39 anos, no Rio de Janeiro.",
+      "O laudo apontou um infarto ligado a uma má-formação no coração, e não overdose.",
+      "O Segundo Sol é a gravação mais tocada dela nos últimos cinco anos, segundo o Ecad.",
+      "O filme sobre a cantora está previsto para o segundo semestre de 2027."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Era tímida fora do palco e gigante em cima dele. Hoje, 29 de dezembro, faz 25 anos que o Brasil perdeu Cássia Eller."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Ela tinha acabado de completar 39 anos. E vivia o melhor momento da carreira."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O ano em que tudo aconteceu"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em janeiro de 2001, Cássia cantou no Rock in Rio, no show de maior público da vida dela. No repertório, teve até Smells Like Teen Spirit, do Nirvana, a pedido do filho."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Depois veio o Acústico MTV, com direção musical de Nando Reis. O disco passou de 1 milhão de cópias vendidas e virou trilha de uma geração."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Entre maio e dezembro, foram 95 shows."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "A morte e o boato"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Cássia morreu em 29 de dezembro de 2001, em uma clínica em Laranjeiras, no Rio. Na época, muita gente falou em overdose."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O laudo mostrou outra coisa. Foi um infarto, ligado a uma má-formação no coração."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "A guarda de Chicão"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O filho dela, Francisco, tinha oito anos. O pai dele, o baixista Otávio Fialho, havia morrido em um acidente de carro dias antes do parto. Quem criava o menino com Cássia era Maria Eugênia Vieira Martins, companheira da cantora por 14 anos."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Houve disputa na Justiça com o avô materno. Em outubro de 2002, a guarda definitiva ficou com Maria Eugênia. A decisão é lembrada como um marco para as famílias homoafetivas no Brasil."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O menino cresceu e virou cantor. Hoje é conhecido como Chico Chico."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "As mais tocadas"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O Ecad levantou as gravações de Cássia mais executadas no país nos últimos cinco anos. O Segundo Sol está no topo."
+      },
+      {
+        "tipo": "tabela",
+        "cabecalho": [
+          "Posição",
+          "Música",
+          "Autores"
+        ],
+        "linhas": [
+          [
+            "1",
+            "O Segundo Sol",
+            "Nando Reis"
+          ],
+          [
+            "2",
+            "Malandragem",
+            "Cazuza e Frejat"
+          ],
+          [
+            "3",
+            "Por Enquanto",
+            "Renato Russo"
+          ],
+          [
+            "4",
+            "Palavras ao Vento",
+            "Marisa Monte e Moraes Moreira"
+          ],
+          [
+            "5",
+            "All Star",
+            "Nando Reis"
+          ],
+          [
+            "6",
+            "Relicário",
+            "Nando Reis"
+          ],
+          [
+            "7",
+            "Luz dos Olhos",
+            "Nando Reis"
+          ],
+          [
+            "8",
+            "E.C.T.",
+            "Carlinhos Brown, Marisa Monte e Nando Reis"
+          ],
+          [
+            "9",
+            "Lanterna dos Afogados",
+            "Herbert Vianna"
+          ],
+          [
+            "10",
+            "Gatas Extraordinárias",
+            "Caetano Veloso"
+          ]
+        ]
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que vem agora"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Cássia, o Filme tem direção de Diego Freitas, e a atriz Luisa Arraes vive a cantora. As filmagens já terminaram. A estreia está prevista para o segundo semestre de 2027."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "E tem mais. Luisa namora Chico Chico, e os dois esperam o primeiro filho. É o primeiro neto de Cássia."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Linha do tempo"
+      },
+      {
+        "tipo": "linha_do_tempo",
+        "itens": [
+          {
+            "data": "10 de dezembro de 1962",
+            "texto": "Nasce no Rio de Janeiro."
+          },
+          {
+            "data": "1990",
+            "texto": "Lança o primeiro disco, Cássia Eller."
+          },
+          {
+            "data": "Janeiro de 2001",
+            "texto": "Canta no Rock in Rio."
+          },
+          {
+            "data": "2001",
+            "texto": "Lança o Acústico MTV."
+          },
+          {
+            "data": "29 de dezembro de 2001",
+            "texto": "Morre, aos 39 anos."
+          },
+          {
+            "data": "Outubro de 2002",
+            "texto": "Maria Eugênia fica com a guarda definitiva de Chicão."
+          },
+          {
+            "data": "Dezembro de 2002",
+            "texto": "Sai o disco póstumo Dez de Dezembro."
+          },
+          {
+            "data": "2027",
+            "texto": "Previsão de estreia do filme."
+          }
+        ]
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A voz ficou. O segundo sol nunca se pôs."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Qual música dela mora em você?"
+      }
+    ],
+    "cards": [
+      {
+        "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/cassia-eller-25-anos-o-segundo-sol/card.jpg",
+        "alt": "Card com Cássia Eller cantando ao violão, um sol laranja atrás e o texto 25 anos sem Cássia Eller, o segundo sol nunca se pôs",
+        "largura": 1080,
+        "altura": 1350
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "NC News, neto e filme renovam o legado",
+        "url": "https://ncnews.com.br/2026/12/29/cassia-eller-neto-caminho-filme-renovam-legado-malandragem/"
+      },
+      {
+        "titulo": "Sopa Cultural, 25 anos e o filme",
+        "url": "https://sopacultural.com/cassia-eller-25-anos-morte-filme-luisa-arraes-2027/"
+      },
+      {
+        "titulo": "Clip FM, ranking do Ecad",
+        "url": "https://clipfm.com.br/2026/12/29/25-anos-sem-cassia-eller-levantamento-do-ecad-destaca-as-musicas-mais-tocadas-com-a-cantora-como-interprete/"
+      },
+      {
+        "titulo": "Diário do Nordeste, trajetória e laudo",
+        "url": "https://diariodonordeste.verdesmares.com.br/verso/cassia-eller-e-homenageada-pelo-google-em-seu-aniversario-relembre-trajetoria-e-morte-da-cantora-1.3454117"
+      },
+      {
+        "titulo": "O Povo, 15 anos sem Cássia Eller",
+        "url": "https://www.opovo.com.br/noticias/brasil/2016/12/o-pra-sempre-sempre-acaba-15-anos-sem-cassia-eller-relembre-10-musi.html"
+      },
+      {
+        "titulo": "Diário do Pará, juventude no Pará e carreira",
+        "url": "https://diariodopara.com.br/entretenimento/voce/quando-cassia-eller-morou-no-para-juventude-discreta-antes-do-estrelato/"
+      },
+      {
+        "titulo": "Wikipédia, Dez de Dezembro",
+        "url": "https://en.wikipedia.org/wiki/Dez_de_Dezembro"
+      }
+    ],
+    "legenda_instagram": "Hoje faz 25 anos que Cássia Eller se foi. A voz ficou. O segundo sol nunca se pôs."
+  }
+}
