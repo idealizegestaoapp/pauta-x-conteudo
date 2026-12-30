@@ -1,0 +1,187 @@
+{
+  "modo": "novo",
+  "editoria": "tecnologia",
+  "etiquetas": [
+    "Lunarlink",
+    "SpaceX",
+    "Elon Musk",
+    "Lua",
+    "Atualidades"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "Internet na Lua? O plano da SpaceX com a Lunarlink",
+    "linha_fina": "Empresa de Elon Musk pediu autorização aos Estados Unidos para lançar 605 satélites. O projeto ainda não tem aprovação, data nem preço.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/lunarlink-spacex-internet-na-lua/capa.jpg",
+      "alt": "Colagem com o jipe lunar da Apollo 15 no solo da Lua, a Terra ao fundo e dois satélites de papel",
+      "legenda": "O jipe da missão Apollo 15, de 1971, já levava uma antena para falar com a Terra.",
+      "credito": "Arte: Pauta X, com fotos da NASA.",
+      "foco_x": 50,
+      "foco_y": 50,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "A SpaceX pediu em 28 de dezembro autorização para criar a Lunarlink, uma rede de satélites para a Lua.",
+      "Seriam 605 satélites: 288 em volta da Lua e 317 entre a Lua e a Terra.",
+      "A rede levaria internet, localização e imagens a astronautas, jipes e naves.",
+      "Ainda não há aprovação, data de lançamento nem custo divulgado."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "A SpaceX, de Elon Musk, quer levar internet para a Lua. A empresa pediu autorização ao governo dos Estados Unidos para lançar a Lunarlink, uma rede de 605 satélites inspirada na Starlink."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O pedido foi feito em 28 de dezembro à FCC, órgão que tem papel parecido com o da Anatel no Brasil. No dia seguinte, a empresa anunciou o projeto no X."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/lunarlink-spacex-internet-na-lua/terra-e-lua.jpg",
+          "alt": "A Terra, em forma de arco iluminado, acima do horizonte da Lua",
+          "legenda": "A Terra vista da órbita da Lua, em foto da missão Artemis 2, de abril de 2026.",
+          "credito": "NASA",
+          "largura": 1080,
+          "altura": 720
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Como a rede funcionaria"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Dos 605 satélites, 288 ficariam em volta da Lua, para atender quem estiver no solo. Os outros 317 ficariam no caminho entre a Lua e a Terra, para conectar as naves durante a viagem."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A maior parte dos dados seguiria por laser até os satélites da Starlink e, de lá, para a Terra."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/lunarlink-spacex-internet-na-lua/satelites.jpg",
+          "alt": "Infográfico com 288 pontos em volta da Lua e 317 pontos entre a Lua e a Terra",
+          "legenda": "Cada ponto representa um satélite do pedido. Desenho fora de escala.",
+          "credito": "Arte: Pauta X, com fotos da NASA",
+          "largura": 1080,
+          "altura": 1350
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Para que serviria"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A ideia é ligar astronautas, jipes e naves à internet. A rede também teria um sistema de localização, parecido com o GPS, e câmeras para mostrar o solo lunar quase em tempo real."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em fevereiro, Musk disse que a SpaceX mudou o foco de Marte para uma cidade na Lua. Segundo ele, isso poderia ser feito em menos de dez anos."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Já está valendo?"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Ainda não. A FCC precisa primeiro aceitar o pedido para análise e abrir espaço para manifestações. Só depois decide."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A SpaceX não informou quando os satélites seriam lançados nem quanto o projeto custaria. O plano também depende do foguete Starship, que levaria os satélites ao espaço."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/lunarlink-spacex-internet-na-lua/pegada.jpg",
+          "alt": "Marca de bota no solo cinza da Lua",
+          "legenda": "Pegada deixada na Lua pela missão Apollo 11, em 1969.",
+          "credito": "NASA",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Quem mais está nessa corrida"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A NASA contratou a empresa Intuitive Machines para criar uma rede com cinco satélites. O primeiro deve ser lançado em 2027."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A Agência Espacial Europeia também planeja cinco satélites, com os primeiros serviços até o fim de 2028. A China já tem um satélite de comunicação na órbita da Lua desde 2024, o Queqiao-2."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/lunarlink-spacex-internet-na-lua/orion.jpg",
+          "alt": "Parte da nave Orion à esquerda e a Lua crescente à direita, no espaço",
+          "legenda": "A nave Orion e a Lua, com a Terra quase se escondendo, na missão Artemis 2.",
+          "credito": "NASA",
+          "largura": 1080,
+          "altura": 720
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que preocupa"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O lado oculto da Lua é protegido do ruído de rádio da Terra. Por isso, é um dos melhores lugares para ouvir sinais do Universo. O astrônomo Jack Burns, da Universidade do Colorado, alerta que os satélites podem atrapalhar essas observações."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A SpaceX diz que vai combinar o uso da rede com a NASA e com a Fundação Nacional de Ciência dos Estados Unidos."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Outra questão é o descarte. Cada satélite foi projetado para durar cinco anos. Depois, seria derrubado em pontos escolhidos do solo lunar. Seriam cerca de 58 quedas por ano."
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "Quanto pesa cada satélite",
+        "texto": "Algumas reportagens falam em 2,5 quilos. Os veículos que detalharam o pedido à FCC informam 2.500 quilos por satélite, ou 2,5 toneladas."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "E você, qual seria a sua primeira mensagem direto da Lua?"
+      }
+    ],
+    "cards": [],
+    "fontes": [
+      {
+        "titulo": "Tecnoblog, SpaceX prepara a Lunarlink",
+        "url": "https://tecnoblog.net/noticias/depois-da-starlink-musk-prepara-lancamento-da-lunarlink/"
+      },
+      {
+        "titulo": "Bloomberg, o pedido à FCC",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications"
+      },
+      {
+        "titulo": "SpaceQ, comparação com NASA e ESA e as preocupações",
+        "url": "https://spaceq.ca/spacex-lunarlink-fcc-moon-satellites-itu/"
+      },
+      {
+        "titulo": "The Space Road, a situação do pedido",
+        "url": "https://thespaceroad.com/articles/what-is-spacex-lunarlink/"
+      },
+      {
+        "titulo": "Lynnwood Times, detalhes técnicos e falas de Musk",
+        "url": "https://lynnwoodtimes.com/2026/12/29/spacex-lunarlink/"
+      },
+      {
+        "titulo": "NASA, banco de imagens",
+        "url": "https://images.nasa.gov/"
+      }
+    ],
+    "legenda_instagram": "A SpaceX pediu autorização aos EUA para criar a Lunarlink, uma rede de 605 satélites que levaria internet para a Lua."
+  }
+}
