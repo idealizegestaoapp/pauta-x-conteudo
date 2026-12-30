@@ -1,0 +1,212 @@
+{
+  "modo": "novo",
+  "editoria": "musica",
+  "etiquetas": [
+    "Ashe",
+    "Stop The Wedding!",
+    "Spotify",
+    "TikTok"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "Stop The Wedding!: a noiva que Ashe queria salvar era ela mesma",
+    "linha_fina": "A ideia da música veio no dia em que a cantora se casou de novo, em 2025. O recado, porém, é para a noiva do primeiro casamento.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/ashe-stop-the-wedding-historia/capa.jpg",
+      "alt": "Colagem com Ashe de bobes no cabelo, cantando, entre uma foto em preto e branco dela de vestido branco, um bolo de casamento e uma placa de pare",
+      "legenda": "Ashe no clipe de Stop The Wedding!, dirigido por Silken Weinberg.",
+      "credito": "Arte: Pauta X, com imagens do clipe e de divulgação.",
+      "foco_x": 50,
+      "foco_y": 45,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "Stop The Wedding! voltou ao 1º lugar da parada global do Spotify em 27 de dezembro de 2026.",
+      "A ideia surgiu em 2025, no dia do segundo casamento de Ashe.",
+      "A letra fala com a Ashe mais jovem, que pensou em cancelar o primeiro casamento e não conseguiu.",
+      "No TikTok, a música virou trilha de histórias sobre sinais de alerta em relacionamentos."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Dia do casamento. Ashe está se arrumando, feliz, em paz. E, do nada, vem um pensamento: ela devia ter parado o outro."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O outro é o primeiro casamento da cantora americana, que terminou em divórcio em 2018. E foi desse contraste que nasceu Stop The Wedding!, uma das músicas mais ouvidas do mundo neste fim de ano."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/ashe-stop-the-wedding-historia/penteadeira.jpg",
+          "alt": "Mulher de vestido claro e bobes no cabelo sentada diante de uma penteadeira, em cena do clipe",
+          "legenda": "Ashe se arruma na penteadeira, em cena do clipe.",
+          "credito": "Reprodução/YouTube",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O casamento à beira-mar"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em português, o título quer dizer parem o casamento. O pedido é para ela mesma, anos atrás."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Ashe contou à BBC que não se sentia bem com a cerimônia. O noivo queria casar na praia, mesmo sabendo que ela tinha medo do mar. Ela pensou em cancelar, mas não teve segurança para isso."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Na festa, segundo ela disse à revista Glamour, o noivo empurrou o pedaço de bolo inteiro no rosto dela. Ashe resumiu aquele dia como um dia sem paz."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/ashe-stop-the-wedding-historia/mar.jpg",
+          "alt": "Homem de terno flutua de bruços em água azul, visto de cima, em cena do clipe",
+          "legenda": "Cena do clipe, inspirado nos filmes de Alfred Hitchcock.",
+          "credito": "Reprodução/YouTube",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "A primeira música sobre o assunto"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Da separação já tinha saído um sucesso. Moral of the Story foi escrita durante o divórcio e lançada em 2019. A faixa entrou no filme Para Todos os Garotos: P.S. Ainda Amo Você, da Netflix."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Para Ashe, a música nova é a irmã mais velha e mais sábia daquela. Uma tenta entender o que aconteceu. A outra queria ter chegado antes."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O dia em que tudo fez sentido"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Em outubro de 2025, ela se casou com o músico John Clark Canada. Estava tão feliz que quase esqueceu de cortar o bolo. Foi nesse dia que percebeu o quanto o primeiro casamento tinha sido diferente."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Ashe escreveu a música com Noah Conrad, que também produziu, e Annika Bennett. O lançamento foi em 7 de agosto de 2026. Ela abre o quarto álbum da cantora, The Girl Of Your Dreams."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Do TikTok ao topo"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "No TikTok, a faixa virou trilha de relatos sobre relacionamentos que deram errado. Em novembro, já aparecia em mais de 300 mil publicações."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Depois vieram o 1º lugar no Reino Unido, em dezembro, e o topo da parada global do Spotify. No dia 28 de dezembro, foram 3,88 milhões de reproduções em 24 horas."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/ashe-stop-the-wedding-historia/carro.jpg",
+          "alt": "Mulher canta ao volante de um carro, em cena do clipe",
+          "legenda": "No clipe, ela vai embora de carro.",
+          "credito": "Reprodução/YouTube",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Linha do tempo"
+      },
+      {
+        "tipo": "linha_do_tempo",
+        "itens": [
+          {
+            "data": "2018",
+            "texto": "O primeiro casamento termina em divórcio."
+          },
+          {
+            "data": "2019",
+            "texto": "Ashe lança Moral of the Story."
+          },
+          {
+            "data": "Outubro de 2025",
+            "texto": "Ela se casa de novo e tem a ideia da música."
+          },
+          {
+            "data": "7 de agosto de 2026",
+            "texto": "Stop The Wedding! é lançada."
+          },
+          {
+            "data": "16 de outubro de 2026",
+            "texto": "Sai o álbum The Girl Of Your Dreams."
+          },
+          {
+            "data": "27 de dezembro de 2026",
+            "texto": "A música volta ao 1º lugar global do Spotify."
+          }
+        ]
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "Não é sobre o casamento do Finneas",
+        "texto": "Alguns fãs acharam que a música era para impedir o casamento de Finneas, amigo e parceiro musical de Ashe, com Claudia Sulewski. Ela negou e disse que tinha acabado de se casar."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "E uma coincidência brasileira: em 1966, Wanderléa já cantava Pare o Casamento. É outra música, versão de uma gravação do grupo The Charmettes."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Ashe não conseguiu parar o próprio casamento. Mas talvez esteja parando o de muita gente."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Qual sinal você demorou para enxergar?"
+      }
+    ],
+    "cards": [],
+    "fontes": [
+      {
+        "titulo": "RouteNote, a história por trás da música, com relato à BBC",
+        "url": "https://routenote.com/radar/ashe-stop-the-wedding-meaning-the-true-story-behind-the-hit/"
+      },
+      {
+        "titulo": "Yahoo, a música no TikTok e a entrevista à Glamour",
+        "url": "https://www.yahoo.com/entertainment/music/article/ashes-stop-the-wedding-is-tiktoks-favorite-breakup-anthem-it-was-inspired-by-her-own-divorce-202107580.html"
+      },
+      {
+        "titulo": "Rolling Stone, os bastidores da criação",
+        "url": "https://www.rollingstone.com/music/music-news/the-breakdown-ashe-stop-the-wedding-1235676048/"
+      },
+      {
+        "titulo": "Ratings Game Music, a parada global de 28 de dezembro",
+        "url": "https://ratingsgamemusic.com/2026/12/29/ashe-sienna-spiro-global-spotify-chart/"
+      },
+      {
+        "titulo": "Headline Planet, a volta ao 1º lugar",
+        "url": "https://headlineplanet.com/home/2026/12/28/ashes-stop-the-wedding-returns-to-1-on-global-spotify-streaming-chart-ella-langleys-choosin-texas-leads-in-us/"
+      },
+      {
+        "titulo": "Official Charts, parada britânica de 4 de dezembro",
+        "url": "https://www.officialcharts.com/charts/singles-chart/20261204/7501/"
+      },
+      {
+        "titulo": "My Kiss Radio, Ashe nega o boato sobre Finneas",
+        "url": "https://mykissradio.com/2026/11/24/ashe-shuts-down-rumors-that-her-song-stop-the-wedding-was-about-finneas-marriage/"
+      },
+      {
+        "titulo": "Wikipédia, Stop the Wedding!",
+        "url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!"
+      }
+    ],
+    "legenda_instagram": "Ela estava feliz, se arrumando para casar. E pensou: eu devia ter parado o outro. Foi assim que nasceu Stop The Wedding!, da Ashe."
+  }
+}
