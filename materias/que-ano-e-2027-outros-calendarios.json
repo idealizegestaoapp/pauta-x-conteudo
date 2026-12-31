@@ -1,5 +1,5 @@
 {
-  "modo": "novo",
+  "modo": "ajuste",
   "editoria": "cultura",
   "etiquetas": [
     "2027",
@@ -19,7 +19,7 @@
       "legenda": "Cada tradição conta os anos a partir de um ponto diferente.",
       "credito": "Arte: Pauta X, com peças do The Met e foto da NASA.",
       "foco_x": 50,
-      "foco_y": 45,
+      "foco_y": 2,
       "largura": 1080,
       "altura": 810
     },
@@ -205,6 +205,7 @@
         "url": "https://agenciabrasil.ebc.com.br/foto/2025-12/festa-de-iemanja-na-praia-vermelha-1767190613"
       }
     ],
-    "legenda_instagram": "Feliz 2027! Mas só para uma parte do mundo. Na Tailândia começa 2570. Na Etiópia, ainda é 2019."
+    "legenda_instagram": "Feliz 2027! Mas só para uma parte do mundo. Na Tailândia começa 2570. Na Etiópia, ainda é 2019.",
+    "video_url": "https://www.youtube.com/shorts/JhiiORg8C9w"
   }
 }
