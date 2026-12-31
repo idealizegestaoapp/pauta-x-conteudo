@@ -1,0 +1,210 @@
+{
+  "modo": "novo",
+  "editoria": "cultura",
+  "etiquetas": [
+    "2027",
+    "Ano-Novo",
+    "Calendário",
+    "Numerologia",
+    "Horóscopo chinês",
+    "Orixás"
+  ],
+  "campos": {
+    "tipo": "noticia",
+    "titulo": "Nem todo mundo está em 2027: que ano é em outros calendários",
+    "linha_fina": "Na Tailândia começa 2570, e na Etiópia ainda é 2019. Veja de onde vem o nosso número e o que numerologia, horóscopo chinês e religiões de matriz africana dizem do ano novo.",
+    "foto": {
+      "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/que-ano-e-2027-outros-calendarios/capa.jpg",
+      "alt": "Colagem com a Terra ao centro, cercada por um Buda tailandês, uma cruz etíope, uma lâmpada de mesquita, a medalha do papa Gregório XIII e uma cabra chinesa de cerâmica",
+      "legenda": "Cada tradição conta os anos a partir de um ponto diferente.",
+      "credito": "Arte: Pauta X, com peças do The Met e foto da NASA.",
+      "foco_x": 50,
+      "foco_y": 45,
+      "largura": 1080,
+      "altura": 810
+    },
+    "resumo": [
+      "2027 é o ano do calendário gregoriano, instituído em 1582.",
+      "O número do ano vem de uma contagem criada pelo monge Dionísio por volta de 525.",
+      "Em 1º de janeiro, é 2570 na Tailândia, 2019 na Etiópia e ano 9 no Japão.",
+      "Na numerologia, 2027 soma 11, que se reduz a 2.",
+      "A Cabra de Fogo começa em 6 de fevereiro.",
+      "Não existe um orixá regente único para todas as casas."
+    ],
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "À meia-noite, muita gente vai gritar feliz 2027. Só que, em boa parte do mundo, o ano tem outro número."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Isso não quer dizer que esses lugares ignorem o nosso calendário. Muitos usam os dois: um para o dia a dia internacional, outro para a vida oficial, religiosa ou cultural."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Que ano é em 1º de janeiro de 2027"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Na Tailândia, 2570. O país conta os anos pela era budista."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Na Etiópia, 2019. O ano novo de lá só chega em setembro."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "No calendário judaico, 5787. A virada será em outubro."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "No calendário islâmico, 1448. Ele segue a Lua, e o próximo ano começa em junho."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "No Japão, é o ano 9 da era Reiwa. A contagem recomeça a cada imperador."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/que-ano-e-2027-outros-calendarios/objetos.jpg",
+          "alt": "Colagem com uma cruz etíope, uma Bíblia hebraica aberta e uma lâmpada de mesquita azul",
+          "legenda": "Cruz da Etiópia, Bíblia hebraica do século XIV e lâmpada de mesquita do século XIX.",
+          "credito": "Arte: Pauta X, com peças do The Met, em domínio público.",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Por que é 2027 para nós"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "2027 é o ano do calendário gregoriano, instituído pelo papa Gregório XIII em 1582. A reforma acertou os dias, que tinham saído do compasso das estações. Naquele ano, depois de 4 de outubro veio o dia 15."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/que-ano-e-2027-outros-calendarios/gregorio.jpg",
+          "alt": "Medalha antiga com o perfil do papa Gregório XIII",
+          "legenda": "Medalha do papa Gregório XIII, feita em 1579.",
+          "credito": "Arte: Pauta X, com peças do The Met, em domínio público.",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O número do ano, porém, já vinha de muito antes. Por volta de 525, o monge Dionísio, conhecido como o Exíguo, passou a contar os anos a partir do nascimento de Jesus."
+      },
+      {
+        "tipo": "entenda",
+        "titulo": "E se a conta estiver errada?",
+        "texto": "A maioria dos historiadores situa o nascimento de Jesus entre 6 e 4 a.C. Uma das pistas é a morte do rei Herodes, em 4 a.C. Por essa conta, já teríamos passado de 2030: estaríamos entre 2031 e 2033."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que diz a numerologia"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "A soma é simples: 2 + 0 + 2 + 7 = 11. Parte das escolas mantém o 11, visto como número mestre, ligado à intuição. Outra parte reduz: 1 + 1 = 2, o número da parceria, da escuta e da cooperação."
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "O que diz o horóscopo chinês"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O ano da Cabra de Fogo começa em 6 de fevereiro de 2027 e vai até 25 de janeiro de 2028. A Cabra é associada à bondade, à criatividade e à sensibilidade. O fogo traz energia e iniciativa. Quem nascer antes da virada ainda é do Cavalo de Fogo."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/que-ano-e-2027-outros-calendarios/cabra.jpg",
+          "alt": "Cabra chinesa de cerâmica diante de um sol com chamas de papel",
+          "legenda": "Cabra de cerâmica feita na China no século VI.",
+          "credito": "Arte: Pauta X, com peças do The Met, em domínio público.",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "E os orixás regentes"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Aqui não há uma resposta única. No candomblé, a regência sai do jogo de búzios de cada casa, perto da virada, e vale para aquela comunidade."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Na Umbanda, uma tabela muito usada liga cada dia da semana a um orixá. Como 1º de janeiro cai numa sexta-feira, muitas casas apontam Oxalá, da paz e da fé. Iemanjá, do acolhimento, também está entre as mais citadas. Há ainda leituras que incluem Xangô."
+      },
+      {
+        "tipo": "imagem",
+        "foto": {
+          "url": "https://raw.githubusercontent.com/idealizegestaoapp/pauta-x-conteudo/main/midia/que-ano-e-2027-outros-calendarios/iemanja.jpg",
+          "alt": "Barco enfeitado com o nome Iemanjá e pessoas ao lado, tocando na madeira",
+          "legenda": "Festa de Iemanjá na Praia Vermelha, no Rio, em dezembro de 2025.",
+          "credito": "Tânia Rêgo/Agência Brasil",
+          "largura": 1080,
+          "altura": 810
+        }
+      },
+      {
+        "tipo": "intertitulo",
+        "texto": "Quase o mesmo recado"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "São contas diferentes, de povos diferentes. Mas parceria, bondade, paz e acolhimento falam de algo parecido: cuidar uns dos outros."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "As leituras de numerologia, horóscopo e regência são tradições e crenças, não previsões comprovadas."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Então, à meia-noite, não importa que ano é. Importa quem você vai abraçar."
+      }
+    ],
+    "cards": [],
+    "fontes": [
+      {
+        "titulo": "SecurityLab, o ano em diferentes países em 2027 (em russo)",
+        "url": "https://www.securitylab.ru/blog/personal/Bitbox/364425.php"
+      },
+      {
+        "titulo": "World History Encyclopedia, a origem da contagem antes e depois de Cristo",
+        "url": "https://www.worldhistory.org/article/1041/the-origin--history-of-the-bcece-dating-system/"
+      },
+      {
+        "titulo": "History, quando Jesus nasceu",
+        "url": "https://www.history.com/articles/jesus-birth-bible"
+      },
+      {
+        "titulo": "The Met, medalha do papa Gregório XIII",
+        "url": "https://www.metmuseum.org/art/collection/search/191961"
+      },
+      {
+        "titulo": "Terra, 2027 na numerologia",
+        "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/2027-sera-o-ano-universal-2-saiba-o-que-isso-significa,64321eaee531cc58996040f1cb27edbd1ltg6s4x.html"
+      },
+      {
+        "titulo": "Diário do Pará, o ano da Cabra de Fogo",
+        "url": "https://diariodopara.com.br/cotidiano/2027-sera-o-ano-da-cabra-de-fogo-no-horoscopo-chines-saiba-o-que-significa/"
+      },
+      {
+        "titulo": "Axé Umbanda, orixá regente de 2027",
+        "url": "https://www.axeumbanda.com.br/glossario/orixa-regente-de-2027/"
+      },
+      {
+        "titulo": "Agência Brasil, Festa de Iemanjá na Praia Vermelha",
+        "url": "https://agenciabrasil.ebc.com.br/foto/2025-12/festa-de-iemanja-na-praia-vermelha-1767190613"
+      }
+    ],
+    "legenda_instagram": "Feliz 2027! Mas só para uma parte do mundo. Na Tailândia começa 2570. Na Etiópia, ainda é 2019."
+  }
+}
